@@ -520,16 +520,20 @@
 <script>
 const KEY = 'undian_jumat_berdampak_v1';   // kunci sendiri: tidak bercampur dengan data undian MEKAR BERSAMA di browser yang sama
 const LOTTIE_KEY = 'undian_jumat_berdampak_lottie';
-// urutan undian dari bawah ke atas: no. 1 (Payung) duluan, grand prize paling akhir
-const DEFAULTS_VERSION = 2;
+// urutan undian dari bawah ke atas: no. 1 (Payung) duluan, Sepeda Listrik paling akhir
+const DEFAULTS_VERSION = 3;
 const DEFAULT_PRIZES = [
-  {no:7, name:'Wireless Bone Conduction Headphone',     qty:1,  mode:'single', grand:true},
-  {no:6, name:'IconGreen - Kipas Portable',             qty:10, mode:'bulk'},
-  {no:5, name:'IconDigi - PowerBank',                   qty:10, mode:'bulk'},
-  {no:4, name:'PLN Mobile - EV Poin 100rb',             qty:13, mode:'bulk'},
-  {no:3, name:'PLN Mobile - Voucher Listrik 100rb',     qty:7,  mode:'bulk'},
-  {no:2, name:'PLN Mobile - Merchandise Exclusive',     qty:3,  mode:'bulk'},
-  {no:1, name:'PLN Mobile - Payung',                    qty:5,  mode:'bulk'},
+  {no:11, name:'Sepeda Listrik',                        qty:1,  mode:'single', grand:true},
+  {no:10, name:'Wireless Bone Conduction Headphone',    qty:1,  mode:'single', grand:true},
+  {no:9,  name:'Tablet',                                qty:1,  mode:'single', grand:true},
+  {no:8,  name:'Smartband',                             qty:5,  mode:'bulk',   grand:true},
+  {no:7,  name:'TWS',                                   qty:5,  mode:'bulk',   grand:true},
+  {no:6,  name:'IconGreen - Kipas Portable',            qty:10, mode:'bulk'},
+  {no:5,  name:'IconDigi - PowerBank',                  qty:15, mode:'bulk'},
+  {no:4,  name:'PLN Mobile - EV Poin 100rb',            qty:13, mode:'bulk'},
+  {no:3,  name:'PLN Mobile - Voucher Listrik 100rb',    qty:7,  mode:'bulk'},
+  {no:2,  name:'PLN Mobile - Merchandise Exclusive',    qty:3,  mode:'bulk'},
+  {no:1,  name:'PLN Mobile - Payung',                   qty:5,  mode:'bulk'},
 ];
 // peserta undian khusus SBU (terpisah dari daftar tamu)
 const DEFAULT_SBUS = ['SBU SUMBAGUT','SBU SUMBAGSEL','SBU SUMBAGTENG','SBU JABAR','SBU JATENG','SBU JATIM','SBU KALIMANTAN','SBU BALI NUSRA','SBU SULAWESI DAN IBT'];
